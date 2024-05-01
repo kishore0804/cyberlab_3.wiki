@@ -28,10 +28,8 @@ An ICMP redirect Denial of Service (DoS) attack involves an adversary flooding a
 ### DOS Attack
 
 An ICMP redirect Denial of Service (DoS) attack involves an adversary flooding a target network or system with forged ICMP redirect messages. These messages are crafted to deceive the victim's devices into updating their routing tables excessively, leading to network congestion or service disruption. By overwhelming the victim's rou
-![305684365-7590d22d-4e57-4b12-b713-6ba32cb0b56a](https://github.com/kishore0804/cyberlab_3/assets/109405629/59880461-70b5-4386-8bb0-b3e5d4b25e89)
-ting infrastructure with false redirection information, legitimate network traffic may be misrouted or dropped, causing a denial of service to legitimate users or services.
 
-![image](https://github.com/kishore0804/cyberlab_3/assets/109405629/30c17d72-4042-4f43-bf65-47bbb217d6f5)
+ting infrastructure with false redirection information, legitimate network traffic may be misrouted or dropped, causing a denial of service to legitimate users or services.
 
 
 ![image](https://github.com/kishore0804/cyberlab_3/assets/109405629/94f04a5f-4081-4775-8dbb-8528dc189bbf)
@@ -53,6 +51,6 @@ ARP poisoning DNS spoofing is a cyber attack method wherein an assailant merges 
 
 An ARP poisoning Denial of Service (DoS) attack is a malicious tactic where an attacker floods a network with forged Address Resolution Protocol (ARP) messages. These messages are designed to corrupt the ARP caches of devices within the network, causing confusion and disruption in communication. As a result, legitimate devices may be unable to communicate effectively, leading to network congestion or even complete network downtime.
 
-![image](https://github.com/kishore0804/cyberlab_3/assets/109405629/ec1c16e9-d2f7-4281-947b-796cf10d60a7)
+
 
 ![image](https://github.com/kishore0804/cyberlab_3/assets/109405629/70c1e620-4db3-4f80-83fa-5d52d8c1a4eb)
